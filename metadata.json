@@ -1,0 +1,7 @@
+{
+  "name": "AYOUB EMPIRE",
+  "description": "A majestic realm of faith and strength. Ascend to the throne of the AYOUB EMPIRE.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
